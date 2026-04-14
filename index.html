@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <!-- Add Google Font for a modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="game-container">
+        <header class="game-header">
+            <h1 class="title">ROCK PAPER SCISSORS</h1>
+
+            <div class="score-board">
+                <div class="score-card">
+                    <span class="score-label">WINS</span>
+                    <span class="score-num js-win">0</span>
+                </div>
+                <div class="score-card">
+                    <span class="score-label">TIES</span>
+                    <span class="score-num js-tie">0</span>
+                </div>
+                <div class="score-card">
+                    <span class="score-label">LOSSES</span>
+                    <span class="score-num js-lose">0</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="arena">
+            <div class="result-area">
+                <h2 class="js-result">Choose your weapon!</h2>
+                <div class="js-moves move-display"></div>
+            </div>
+
+            <div class="controls">
+                <button onclick="playGame('stone')" class="move-button stone-btn">
+                    <div class="inner-circle">
+                        <img src="stone.png" alt="Stone" class="picture">
+                    </div>
+                </button>
+                <button onclick="playGame('paper')" class="move-button paper-btn">
+                    <div class="inner-circle">
+                        <img src="paper.png" alt="Paper" class="picture">
+                    </div>
+                </button>
+                <button onclick="playGame('scissors')" class="move-button scissors-btn">
+                    <div class="inner-circle">
+                        <img src="scissors.png" alt="Scissors" class="picture">
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <footer class="game-footer">
+            <button onclick="resetScore()" class="reset-btn">
+                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15">
+                    </path>
+                </svg>
+                Reset Score
+            </button>
+        </footer>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
